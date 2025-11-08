@@ -53,10 +53,15 @@ The `CarouselView` widget displays a scrollable list of items in a carousel form
    - Demonstrated by populating the carousel with multiple product/image cards
    - Impact: Defines the actual content users scroll through
 
-## UI Screenshot
+## UI Screenshots
 
-![CarouselView Demo](screenshot.png)
-*Add your app screenshot here - show the carousel in action*
+### Main Screen
+![CarouselView Demo - Main Screen](screenshot1.png)
+*Main screen showing Multi-browse layout (weighted) and Uncontained layout (fixed itemExtent) with navigation buttons*
+
+### Hero Layout View
+![CarouselView Demo - Hero Layout](screenshot2.png)
+*Hero layout (weighted) view showcasing the featured carousel with larger center item and multi-browse layout*
 
 ## Real-World Use Case
 
